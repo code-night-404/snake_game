@@ -1,24 +1,15 @@
-Snake Game 🐍
+# Snake Game 🐍  
 
-A simple Snake game implemented in Python.
+A simple **Snake game** implemented in **Python**.  
 
-🎮 Features
+## 🎮 Features  
+- Classic snake mechanics (eat food → grow longer)  
+- Retro-style tilemap and sound effects  
+- Lightweight and easy to run  
 
-Classic snake mechanics (eat food → grow longer).
+## 📦 Requirements  
+- Python 3.x  
 
-Retro-style tilemap and sound effects.
-
-Lightweight and easy to run.
-
-📦 Requirements
-
-Python 3.x
-
-▶️ How to Run
-python game.py
-
-🎨 Assets
-
-Tilemap: cosme.itch.io/snake
-
-Sound Effects: dagurasusk.itch.io/retrosounds
+## ▶️ How to Run  
+```bash
+python snake.py
